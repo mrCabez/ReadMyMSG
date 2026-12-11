@@ -1,0 +1,26 @@
+From: Associazione di quartiere <notizie@example.net>
+To: Anna Bianchi <anna.bianchi@example.org>
+Subject: Notiziario =?utf-8?b?4oCT?= Gli eventi di dicembre nel quartiere
+Date: Wed, 18 Nov 2026 08:00:00 +0100
+Message-ID: <179674826032.864.15364489940448644395@example.org>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============2481412367109367093=="
+
+--===============2481412367109367093==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Gli eventi di dicembre nel quartiere.
+
+--===============2481412367109367093==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Calibri,Carlito,Arial,sans-serif;font-size:1=
+1pt;color:#222"><h2 style=3D'color:#3c6080'>Eventi di dicembre</h2><ul><li>Me=
+rcatino d'inverno, 13 dicembre</li><li>Giornata delle riparazioni, 6 dicembre=
+</li><li>Concerto del coro, 20 dicembre</li></ul></body></html>
+
+--===============2481412367109367093==--

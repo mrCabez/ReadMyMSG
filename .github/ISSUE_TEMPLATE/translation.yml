@@ -1,0 +1,35 @@
+name: Translation
+description: Ask for a new language or report a translation error.
+title: "[Translation] "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping with the translations of ReadMyMSG.
+        Please do not paste the content of real e-mails: they contain personal data.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it about?
+      options:
+        - A new language
+        - An error in an existing translation
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: "For example: Portuguese (Brazil)"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: |
+        For an error: the text as it appears now, where you saw it (window, menu, message), and your suggestion.
+        For a new language: tell us if you can translate or review it yourself.
+    validations:
+      required: true

@@ -1,0 +1,507 @@
+# Italian translation of ReadMyMSG.
+# This file is distributed under the same license as ReadMyMSG (GPL-3.0-or-later).
+msgid ""
+msgstr ""
+"Project-Id-Version: ReadMyMSG\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/ReadMyMsg.Core/HtmlRenderer.cs
+msgid "(No text)"
+msgstr "(Nessun testo)"
+
+#. file name given to an attached message that has no subject.
+#: src/ReadMyMsg.Core/MailLoader.cs src/ReadMyMsg.Core/MailText.cs src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Message"
+msgstr "Messaggio"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "(no subject)"
+msgstr "(nessun oggetto)"
+
+#. sender of a message sent on behalf of someone else, e.g. "Anna <anna@example.com> on behalf of Sales <sales@example.com>".
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "{sender} on behalf of {represented}"
+msgstr "{sender} per conto di {represented}"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "{count} byte"
+msgid_plural "{count} bytes"
+msgstr[0] "{count} byte"
+msgstr[1] "{count} byte"
+
+#. file size in kilobytes; {size} is a number such as "12".
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "{size} KB"
+msgstr "{size} KB"
+
+#. file size in megabytes; {size} is a number such as "1.5".
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "{size} MB"
+msgstr "{size} MB"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "external link"
+msgstr "collegamento esterno"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "Appointment"
+msgstr "Appuntamento"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "Contact"
+msgstr "Contatto"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "Task"
+msgstr "Attività"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "Note"
+msgstr "Nota"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "Encrypted message: the content cannot be read without the recipient's private key."
+msgstr "Messaggio cifrato: il contenuto non può essere letto senza la chiave privata del destinatario."
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "Digitally signed message from {signer}."
+msgstr "Messaggio con firma digitale di {signer}."
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "Digitally signed message."
+msgstr "Messaggio con firma digitale."
+
+#. the labels below are the names of the fields of a message header.
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "message field"
+msgid "From"
+msgstr "Da"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "message field"
+msgid "To"
+msgstr "A"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "message field"
+msgid "Cc"
+msgstr "Cc"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "message field"
+msgid "Bcc"
+msgstr "Ccn"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "message field"
+msgid "Date"
+msgstr "Data"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "message field"
+msgid "Attachments"
+msgstr "Allegati"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Start"
+msgstr "Inizio"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "End"
+msgstr "Fine"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Location"
+msgstr "Luogo"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Recurrence"
+msgstr "Ricorrenza"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Attendees"
+msgstr "Partecipanti"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Due date"
+msgstr "Scadenza"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Status"
+msgstr "Stato"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "% complete"
+msgstr "Completamento"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Assigned to"
+msgstr "Assegnatario"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Name"
+msgstr "Nome"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Company"
+msgstr "Azienda"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Department"
+msgstr "Reparto"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Job title"
+msgstr "Mansione"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Email"
+msgstr "Email"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Email 2"
+msgstr "Email 2"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Email 3"
+msgstr "Email 3"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Mobile phone"
+msgstr "Cellulare"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Business phone"
+msgstr "Telefono ufficio"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Home phone"
+msgstr "Telefono casa"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Fax"
+msgstr "Fax"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Business address"
+msgstr "Indirizzo ufficio"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Home address"
+msgstr "Indirizzo casa"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Website"
+msgstr "Sito web"
+
+#: src/ReadMyMsg/Dialogs.cs
+msgid "Yes"
+msgstr "Sì"
+
+#: src/ReadMyMsg/Dialogs.cs
+msgid "OK"
+msgstr "OK"
+
+#: src/ReadMyMsg/Dialogs.cs
+msgid "No"
+msgstr "No"
+
+#: src/ReadMyMsg/FileAssociation.cs
+msgid "E-mail message"
+msgstr "Messaggio di posta"
+
+#: src/ReadMyMsg/FileAssociation.cs
+msgid "Read saved e-mail messages (.msg and .eml)"
+msgstr "Leggi i messaggi di posta salvati (.msg e .eml)"
+
+#: src/ReadMyMsg/MailItem.cs
+msgid "Unreadable: {error}"
+msgstr "Non leggibile: {error}"
+
+#: src/ReadMyMsg/MailItem.cs
+msgid "too many nested parts"
+msgstr "troppe parti annidate"
+
+#: src/ReadMyMsg/MailItem.cs
+msgid "not a valid .msg or .eml message"
+msgstr "non è un messaggio .msg o .eml valido"
+
+#: src/ReadMyMsg/MailItem.cs
+msgid "the file is too large to be an e-mail message"
+msgstr "il file è troppo grande per essere un messaggio di posta"
+
+#. name of the Ctrl key as printed on keyboards in your language (German: "Strg"), used in "Ctrl+O".
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Open file…"
+msgstr "Apri file…"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Open folder…"
+msgstr "Apri cartella…"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Include subfolders"
+msgstr "Includi sottocartelle"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Save attachments…"
+msgstr "Salva allegati…"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Print…"
+msgstr "Stampa…"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Export PDF…"
+msgstr "Esporta PDF…"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Headers…"
+msgstr "Intestazioni…"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Open with…"
+msgstr "Apri con…"
+
+#. tooltip of the language menu. Keep it short.
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Language"
+msgstr "Lingua"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Search"
+msgstr "Cerca"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Search in subject, sender, recipients, text and attachment names ({key})"
+msgstr "Cerca in oggetto, mittente, destinatari, testo e nomi degli allegati ({key})"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Show images"
+msgstr "Mostra immagini"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "External images blocked: downloading them can tell the sender that you have read the message."
+msgstr "Immagini esterne bloccate: scaricarle può segnalare al mittente che hai letto il messaggio."
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Only .msg and .eml files are supported."
+msgstr "Sono supportati solo i file .msg e .eml."
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Reading… {count} message"
+msgid_plural "Reading… {count} messages"
+msgstr[0] "Lettura in corso… {count} messaggio"
+msgstr[1] "Lettura in corso… {count} messaggi"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "The folder cannot be read."
+msgstr "Impossibile leggere la cartella."
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "No .msg or .eml files found"
+msgstr "Nessun file .msg o .eml trovato"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Cannot read “{file}”."
+msgstr "Impossibile leggere «{file}»."
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "The message contains too many nested parts."
+msgstr "Il messaggio contiene troppe parti annidate."
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "The file is not a valid .msg or .eml message."
+msgstr "Il file non è un messaggio .msg o .eml valido."
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "The file is too large to be an e-mail message."
+msgstr "Il file è troppo grande per essere un messaggio di posta."
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "High importance"
+msgstr "Importanza alta"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "To show messages, install the WebKitGTK package (on Ubuntu and Debian: libwebkit2gtk-4.1-0)."
+msgstr "Per mostrare i messaggi installa il pacchetto WebKitGTK (su Ubuntu e Debian: libwebkit2gtk-4.1-0)."
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Unsupported or unsafe link:"
+msgstr "Collegamento non supportato o non sicuro:"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Website: {host}"
+msgstr "Sito web: {host}"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Open this link?"
+msgstr "Aprire questo collegamento?"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "The link cannot be opened."
+msgstr "Impossibile aprire il collegamento."
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Drag a .msg or .eml file, or a folder, here"
+msgstr "Trascina qui un file .msg o .eml, oppure una cartella"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Ready"
+msgstr "Pronto"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "External file not included in the message: {path}"
+msgstr "File esterno non incluso nel messaggio: {path}"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Click to open, right-click to save"
+msgstr "Clic per aprire, tasto destro per salvare"
+
+#. menu command (verb) to open an attachment.
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Open"
+msgstr "Apri"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Save as…"
+msgstr "Salva con nome…"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "The attachment is not contained in the message, which only points to an external file.\nFor safety it is not opened:"
+msgstr "L'allegato non è contenuto nel messaggio, che indica solo un percorso esterno.\nPer sicurezza non viene aperto:"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Attachment: {name}"
+msgstr "Allegato: {name}"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "The attached message cannot be read."
+msgstr "Impossibile leggere il messaggio allegato."
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "“{name}” is a type of file that can contain programs or harmful code and is not opened directly.\n\nIf you trust the sender you can save it with a right-click."
+msgstr "«{name}» è di un tipo che può contenere programmi o codice dannoso e non viene aperto direttamente.\n\nSe ti fidi del mittente puoi salvarlo con il tasto destro."
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Open “{name}”?\n\nThis type of file can be dangerous: open it only if you trust the sender."
+msgstr "Aprire «{name}»?\n\nQuesto tipo di file può essere pericoloso: aprilo solo se ti fidi del mittente."
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "The attachment cannot be opened."
+msgstr "Impossibile aprire l'allegato."
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Saved: {path}"
+msgstr "Salvato: {path}"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Saving failed."
+msgstr "Salvataggio non riuscito."
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Choose where to save the attachments"
+msgstr "Scegli dove salvare gli allegati"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Saved {count} of {total} attachments in {folder}"
+msgid_plural "Saved {count} of {total} attachments in {folder}"
+msgstr[0] "Salvato {count} allegato su {total} in {folder}"
+msgstr[1] "Salvati {count} allegati su {total} in {folder}"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "E-mail messages"
+msgstr "Messaggi di posta"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "All files"
+msgstr "Tutti i file"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Choose the folder with the messages"
+msgstr "Scegli la cartella con i messaggi"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "{count} message"
+msgid_plural "{count} messages"
+msgstr[0] "{count} messaggio"
+msgstr[1] "{count} messaggi"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "{shown} of {count} message"
+msgid_plural "{shown} of {count} messages"
+msgstr[0] "{shown} su {count} messaggio"
+msgstr[1] "{shown} su {count} messaggi"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "({count} unreadable)"
+msgid_plural "({count} unreadable)"
+msgstr[0] "({count} non leggibile)"
+msgstr[1] "({count} non leggibili)"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "PDF created: {path}"
+msgstr "PDF creato: {path}"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "The PDF could not be created. Check that the file is not open in another program."
+msgstr "Creazione del PDF non riuscita. Verifica che il file non sia aperto in un altro programma."
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Internet headers"
+msgstr "Intestazioni Internet"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "ReadMyMSG is already in the “Open with” menu of .msg and .eml files.\n\nDo you want to remove it?"
+msgstr "ReadMyMSG è già nel menu «Apri con» dei file .msg e .eml.\n\nVuoi rimuoverlo?"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Removed from “Open with”"
+msgstr "Rimosso da «Apri con»"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "To open messages with a double-click: right-click a .msg file → Open with → Choose another app → ReadMyMSG → Always."
+msgstr "Per aprire i messaggi con il doppio clic: clic destro su un file .msg → Apri con → Scegli un'altra app → ReadMyMSG → Sempre."
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "To open messages with a double-click, choose ReadMyMSG as the default application in the file properties."
+msgstr "Per aprire i messaggi con il doppio clic, scegli ReadMyMSG come applicazione predefinita nelle proprietà del file."
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Add ReadMyMSG to the “Open with” menu of .msg and .eml files?\n\nThe default program does not change."
+msgstr "Aggiungere ReadMyMSG al menu «Apri con» dei file .msg e .eml?\n\nIl programma predefinito non cambia."
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Added to “Open with”"
+msgstr "Aggiunto ad «Apri con»"

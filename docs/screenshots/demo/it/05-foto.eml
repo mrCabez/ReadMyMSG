@@ -1,0 +1,26 @@
+From: Giulia Marini <giulia.marini@example.org>
+To: Volontari del laboratorio <volontari@example.org>
+Subject: Foto della giornata aperta
+Date: Sat, 21 Nov 2026 20:03:00 +0100
+Message-ID: <179674826032.864.13565984044392400555@example.org>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============1615427499921396637=="
+
+--===============1615427499921396637==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Ciao a tutti, le foto della giornata aperta sono pronte.
+
+--===============1615427499921396637==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Calibri,Carlito,Arial,sans-serif;font-size:1=
+1pt;color:#222"><p>Ciao a tutti,</p><p>le foto della giornata aperta sono pro=
+nte. Chiedetemi pure una copia di quelle in cui comparite.</p><p>Giulia</p></=
+body></html>
+
+--===============1615427499921396637==--

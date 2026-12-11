@@ -1,0 +1,502 @@
+# Chinese (Simplified) translation of ReadMyMSG.
+# This file is distributed under the same license as ReadMyMSG (GPL-3.0-or-later).
+# Not yet reviewed by a native speaker.
+msgid ""
+msgstr ""
+"Project-Id-Version: ReadMyMSG\n"
+"Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: src/ReadMyMsg.Core/HtmlRenderer.cs
+msgid "(No text)"
+msgstr "（无正文）"
+
+#. file name given to an attached message that has no subject.
+#: src/ReadMyMsg.Core/MailLoader.cs src/ReadMyMsg.Core/MailText.cs src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Message"
+msgstr "邮件"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "(no subject)"
+msgstr "（无主题）"
+
+#. sender of a message sent on behalf of someone else, e.g. "Anna <anna@example.com> on behalf of Sales <sales@example.com>".
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "{sender} on behalf of {represented}"
+msgstr "{sender} 代表 {represented}"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "{count} byte"
+msgid_plural "{count} bytes"
+msgstr[0] "{count} 字节"
+
+#. file size in kilobytes; {size} is a number such as "12".
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "{size} KB"
+msgstr "{size} KB"
+
+#. file size in megabytes; {size} is a number such as "1.5".
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "{size} MB"
+msgstr "{size} MB"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "external link"
+msgstr "外部链接"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "Appointment"
+msgstr "约会"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "Contact"
+msgstr "联系人"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "Task"
+msgstr "任务"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "Note"
+msgstr "便笺"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "Encrypted message: the content cannot be read without the recipient's private key."
+msgstr "加密邮件：没有收件人的私钥，无法读取内容。"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "Digitally signed message from {signer}."
+msgstr "由 {signer} 进行数字签名的邮件。"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgid "Digitally signed message."
+msgstr "已进行数字签名的邮件。"
+
+#. the labels below are the names of the fields of a message header.
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "message field"
+msgid "From"
+msgstr "发件人"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "message field"
+msgid "To"
+msgstr "收件人"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "message field"
+msgid "Cc"
+msgstr "抄送"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "message field"
+msgid "Bcc"
+msgstr "密件抄送"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "message field"
+msgid "Date"
+msgstr "日期"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "message field"
+msgid "Attachments"
+msgstr "附件"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Start"
+msgstr "开始"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "End"
+msgstr "结束"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Location"
+msgstr "地点"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Recurrence"
+msgstr "重复周期"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Attendees"
+msgstr "与会者"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Due date"
+msgstr "截止日期"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Status"
+msgstr "状态"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "% complete"
+msgstr "完成百分比"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Assigned to"
+msgstr "负责人"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Name"
+msgstr "姓名"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Company"
+msgstr "公司"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Department"
+msgstr "部门"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Job title"
+msgstr "职务"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Email"
+msgstr "电子邮件"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Email 2"
+msgstr "电子邮件 2"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Email 3"
+msgstr "电子邮件 3"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Mobile phone"
+msgstr "手机"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Business phone"
+msgstr "单位电话"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Home phone"
+msgstr "住宅电话"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Fax"
+msgstr "传真"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Business address"
+msgstr "单位地址"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Home address"
+msgstr "住宅地址"
+
+#: src/ReadMyMsg.Core/MailText.cs
+msgctxt "item field"
+msgid "Website"
+msgstr "网站"
+
+#: src/ReadMyMsg/Dialogs.cs
+msgid "Yes"
+msgstr "是"
+
+#: src/ReadMyMsg/Dialogs.cs
+msgid "OK"
+msgstr "确定"
+
+#: src/ReadMyMsg/Dialogs.cs
+msgid "No"
+msgstr "否"
+
+#: src/ReadMyMsg/FileAssociation.cs
+msgid "E-mail message"
+msgstr "电子邮件"
+
+#: src/ReadMyMsg/FileAssociation.cs
+msgid "Read saved e-mail messages (.msg and .eml)"
+msgstr "阅读已保存的电子邮件（.msg 和 .eml）"
+
+#: src/ReadMyMsg/MailItem.cs
+msgid "Unreadable: {error}"
+msgstr "无法读取：{error}"
+
+#: src/ReadMyMsg/MailItem.cs
+msgid "too many nested parts"
+msgstr "嵌套部分过多"
+
+#: src/ReadMyMsg/MailItem.cs
+msgid "not a valid .msg or .eml message"
+msgstr "不是有效的 .msg 或 .eml 邮件"
+
+#: src/ReadMyMsg/MailItem.cs
+msgid "the file is too large to be an e-mail message"
+msgstr "文件过大，不可能是电子邮件"
+
+#. name of the Ctrl key as printed on keyboards in your language (German: "Strg"), used in "Ctrl+O".
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Open file…"
+msgstr "打开文件…"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Open folder…"
+msgstr "打开文件夹…"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Include subfolders"
+msgstr "包括子文件夹"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Save attachments…"
+msgstr "保存附件…"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Print…"
+msgstr "打印…"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Export PDF…"
+msgstr "导出 PDF…"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Headers…"
+msgstr "邮件头…"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Open with…"
+msgstr "打开方式…"
+
+#. tooltip of the language menu. Keep it short.
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Language"
+msgstr "语言"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Search"
+msgstr "搜索"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Search in subject, sender, recipients, text and attachment names ({key})"
+msgstr "在主题、发件人、收件人、正文和附件名称中搜索（{key}）"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Show images"
+msgstr "显示图片"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "External images blocked: downloading them can tell the sender that you have read the message."
+msgstr "已阻止外部图片：下载这些图片可能会让发件人知道你已阅读邮件。"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Only .msg and .eml files are supported."
+msgstr "仅支持 .msg 和 .eml 文件。"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Reading… {count} message"
+msgid_plural "Reading… {count} messages"
+msgstr[0] "正在读取… {count} 封邮件"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "The folder cannot be read."
+msgstr "无法读取该文件夹。"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "No .msg or .eml files found"
+msgstr "未找到 .msg 或 .eml 文件"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Cannot read “{file}”."
+msgstr "无法读取“{file}”。"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "The message contains too many nested parts."
+msgstr "邮件包含的嵌套部分过多。"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "The file is not a valid .msg or .eml message."
+msgstr "该文件不是有效的 .msg 或 .eml 邮件。"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "The file is too large to be an e-mail message."
+msgstr "文件过大，不可能是电子邮件。"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "High importance"
+msgstr "重要性：高"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "To show messages, install the WebKitGTK package (on Ubuntu and Debian: libwebkit2gtk-4.1-0)."
+msgstr "若要显示邮件，请安装 WebKitGTK 软件包（Ubuntu 和 Debian：libwebkit2gtk-4.1-0）。"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Unsupported or unsafe link:"
+msgstr "不受支持或不安全的链接："
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Website: {host}"
+msgstr "网站：{host}"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Open this link?"
+msgstr "要打开此链接吗？"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "The link cannot be opened."
+msgstr "无法打开该链接。"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Drag a .msg or .eml file, or a folder, here"
+msgstr "将 .msg 或 .eml 文件或文件夹拖到此处"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Ready"
+msgstr "就绪"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "External file not included in the message: {path}"
+msgstr "邮件中未包含的外部文件：{path}"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Click to open, right-click to save"
+msgstr "单击打开，右键单击保存"
+
+#. menu command (verb) to open an attachment.
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Open"
+msgstr "打开"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Save as…"
+msgstr "另存为…"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "The attachment is not contained in the message, which only points to an external file.\nFor safety it is not opened:"
+msgstr "该附件未包含在邮件中，邮件只指向一个外部文件。\n为安全起见，不会打开："
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Attachment: {name}"
+msgstr "附件：{name}"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "The attached message cannot be read."
+msgstr "无法读取附加的邮件。"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "“{name}” is a type of file that can contain programs or harmful code and is not opened directly.\n\nIf you trust the sender you can save it with a right-click."
+msgstr "“{name}”属于可能包含程序或有害代码的文件类型，不会直接打开。\n\n如果你信任发件人，可以右键单击将其保存。"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Open “{name}”?\n\nThis type of file can be dangerous: open it only if you trust the sender."
+msgstr "要打开“{name}”吗？\n\n此类文件可能有危险：请仅在你信任发件人时打开。"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "The attachment cannot be opened."
+msgstr "无法打开该附件。"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Saved: {path}"
+msgstr "已保存：{path}"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Saving failed."
+msgstr "保存失败。"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Choose where to save the attachments"
+msgstr "选择附件的保存位置"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Saved {count} of {total} attachments in {folder}"
+msgid_plural "Saved {count} of {total} attachments in {folder}"
+msgstr[0] "已将 {count} 个附件（共 {total} 个）保存到 {folder}"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "E-mail messages"
+msgstr "电子邮件"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "All files"
+msgstr "所有文件"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Choose the folder with the messages"
+msgstr "选择邮件所在的文件夹"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "{count} message"
+msgid_plural "{count} messages"
+msgstr[0] "{count} 封邮件"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "{shown} of {count} message"
+msgid_plural "{shown} of {count} messages"
+msgstr[0] "{shown} 封邮件（共 {count} 封）"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "({count} unreadable)"
+msgid_plural "({count} unreadable)"
+msgstr[0] "（{count} 封无法读取）"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "PDF created: {path}"
+msgstr "已创建 PDF：{path}"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "The PDF could not be created. Check that the file is not open in another program."
+msgstr "无法创建 PDF。请检查该文件是否已在其他程序中打开。"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Internet headers"
+msgstr "Internet 邮件头"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "ReadMyMSG is already in the “Open with” menu of .msg and .eml files.\n\nDo you want to remove it?"
+msgstr "ReadMyMSG 已在 .msg 和 .eml 文件的“打开方式”菜单中。\n\n要将其删除吗？"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Removed from “Open with”"
+msgstr "已从“打开方式”中删除"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "To open messages with a double-click: right-click a .msg file → Open with → Choose another app → ReadMyMSG → Always."
+msgstr "若要双击打开邮件：右键单击 .msg 文件 → 打开方式 → 选择其他应用 → ReadMyMSG → 始终。"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "To open messages with a double-click, choose ReadMyMSG as the default application in the file properties."
+msgstr "若要双击打开邮件，请在文件属性中将 ReadMyMSG 选为默认应用程序。"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Add ReadMyMSG to the “Open with” menu of .msg and .eml files?\n\nThe default program does not change."
+msgstr "要将 ReadMyMSG 添加到 .msg 和 .eml 文件的“打开方式”菜单中吗？\n\n默认程序不会改变。"
+
+#: src/ReadMyMsg/MainWindow.axaml.cs
+msgid "Added to “Open with”"
+msgstr "已添加到“打开方式”"

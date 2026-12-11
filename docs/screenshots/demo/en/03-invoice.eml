@@ -1,0 +1,63 @@
+From: Hardware Store <billing@example.com>
+To: Anna Becker <anna.becker@example.org>
+Subject: Invoice 2026-311 for soldering supplies
+Date: Sat, 28 Nov 2026 11:05:00 +0100
+Message-ID: <179674826028.864.18153791321423193697@example.org>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============3482604157551324907=="
+
+--===============3482604157551324907==
+Content-Type: multipart/alternative;
+ boundary="===============4683206651678276829=="
+
+--===============4683206651678276829==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Dear customer, please find attached invoice 2026-311.
+
+--===============4683206651678276829==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Calibri,Carlito,Arial,sans-serif;font-size:1=
+1pt;color:#222"><p>Dear customer,</p><p>please find attached invoice <b>2026-=
+311</b> for your order of soldering supplies.</p><table style=3D"border-colla=
+pse:collapse;margin:12px 0"><tr><th style=3D"text-align:left;padding:6px 12px=
+;background:#548a6c;color:#fff">Item</th><th style=3D"text-align:left;padding=
+:6px 12px;background:#548a6c;color:#fff">Qty</th><th style=3D"text-align:left=
+;padding:6px 12px;background:#548a6c;color:#fff">Total</th></tr><tr><td style=
+=3D"padding:6px 12px;border-bottom:1px solid #dde5df">Soldering wire, 250 g</=
+td><td style=3D"padding:6px 12px;border-bottom:1px solid #dde5df">2</td><td s=
+tyle=3D"padding:6px 12px;border-bottom:1px solid #dde5df">=E2=82=AC 18.40</td=
+></tr><tr><td style=3D"padding:6px 12px;border-bottom:1px solid #dde5df">Deso=
+ldering pump</td><td style=3D"padding:6px 12px;border-bottom:1px solid #dde5d=
+f">1</td><td style=3D"padding:6px 12px;border-bottom:1px solid #dde5df">=E2=
+=82=AC 9.90</td></tr><tr><td style=3D"padding:6px 12px;border-bottom:1px soli=
+d #dde5df">Heat-shrink tubing set</td><td style=3D"padding:6px 12px;border-bo=
+ttom:1px solid #dde5df">3</td><td style=3D"padding:6px 12px;border-bottom:1px=
+ solid #dde5df">=E2=82=AC 14.70</td></tr></table><p>Total: <b>=E2=82=AC 43.00=
+</b>. Thank you for your purchase.</p></body></html>
+
+--===============4683206651678276829==--
+
+--===============3482604157551324907==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Invoice 2026-311.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2Jq
+CjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj4KZW5kb2Jq
+CjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA2MTIg
+NzkyXSAvQ29udGVudHMgNCAwIFIgL1Jlc291cmNlcyA8PCAvRm9udCA8PCAvRjEgNSAwIFIgPj4g
+Pj4gPj4KZW5kb2JqCjQgMCBvYmoKPDwgL0xlbmd0aCA0NyA+PgpzdHJlYW0KQlQgL0YxIDE4IFRm
+IDcyIDcyMCBUZCAoSW52b2ljZSAyMDI2LTMxMSkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1IDAg
+b2JqCjw8IC9UeXBlIC9Gb250IC9TdWJ0eXBlIC9UeXBlMSAvQmFzZUZvbnQgL0hlbHZldGljYSA+
+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAwIG4g
+CjAwMDAwMDAwNTggMDAwMDAgbiAKMDAwMDAwMDExNSAwMDAwMCBuIAowMDAwMDAwMjQxIDAwMDAw
+IG4gCjAwMDAwMDAzMzggMDAwMDAgbiAKdHJhaWxlcgo8PCAvU2l6ZSA2IC9Sb290IDEgMCBSID4+
+CnN0YXJ0eHJlZgo0MDgKJSVFT0YK
+
+--===============3482604157551324907==--

@@ -1,0 +1,26 @@
+From: Anna Becker <anna.becker@example.org>
+To: Amir Haddad <amir.haddad@example.org>
+Cc: Grace Miller <grace.miller@example.org>
+Subject: Welcome to the team!
+Date: Thu, 12 Nov 2026 10:30:00 +0100
+Message-ID: <179674826029.864.11887782837663453609@example.org>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============0473316998763602920=="
+
+--===============0473316998763602920==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Welcome, Amir!
+
+--===============0473316998763602920==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Calibri,Carlito,Arial,sans-serif;font-size:1=
+1pt;color:#222"><p>Dear Amir,</p><p>welcome to the team! Grace will show you =
+the sewing table on your first day.</p><p>Anna</p></body></html>
+
+--===============0473316998763602920==--

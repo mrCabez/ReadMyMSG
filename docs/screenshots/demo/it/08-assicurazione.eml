@@ -1,0 +1,50 @@
+From: Ufficio assicurazioni <ufficio@example.com>
+To: Anna Bianchi <anna.bianchi@example.org>
+Subject: Rinnovo dell'assicurazione per gli eventi
+Date: Thu, 05 Nov 2026 14:45:00 +0100
+Message-ID: <179674826032.864.9770465045668642219@example.org>
+Importance: High
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2431471634015646383=="
+
+--===============2431471634015646383==
+Content-Type: multipart/alternative;
+ boundary="===============5489355801780400141=="
+
+--===============5489355801780400141==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+La vostra assicurazione per gli eventi scade il 31 dicembre.
+
+--===============5489355801780400141==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Calibri,Carlito,Arial,sans-serif;font-size:1=
+1pt;color:#222"><p>Gentile signora Bianchi,</p><p>l'assicurazione per gli eve=
+nti scade il <b>31 dicembre 2026</b>. La preghiamo di rispedirci il modulo di=
+ rinnovo firmato.</p></body></html>
+
+--===============5489355801780400141==--
+
+--===============2431471634015646383==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Modulo di rinnovo.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2Jq
+CjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj4KZW5kb2Jq
+CjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA2MTIg
+NzkyXSAvQ29udGVudHMgNCAwIFIgL1Jlc291cmNlcyA8PCAvRm9udCA8PCAvRjEgNSAwIFIgPj4g
+Pj4gPj4KZW5kb2JqCjQgMCBvYmoKPDwgL0xlbmd0aCA0OCA+PgpzdHJlYW0KQlQgL0YxIDE4IFRm
+IDcyIDcyMCBUZCAoTW9kdWxvIGRpIHJpbm5vdm8pIFRqIEVUCmVuZHN0cmVhbQplbmRvYmoKNSAw
+IG9iago8PCAvVHlwZSAvRm9udCAvU3VidHlwZSAvVHlwZTEgL0Jhc2VGb250IC9IZWx2ZXRpY2Eg
+Pj4KZW5kb2JqCnhyZWYKMCA2CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDAwOSAwMDAwMCBu
+IAowMDAwMDAwMDU4IDAwMDAwIG4gCjAwMDAwMDAxMTUgMDAwMDAgbiAKMDAwMDAwMDI0MSAwMDAw
+MCBuIAowMDAwMDAwMzM5IDAwMDAwIG4gCnRyYWlsZXIKPDwgL1NpemUgNiAvUm9vdCAxIDAgUiA+
+PgpzdGFydHhyZWYKNDA5CiUlRU9GCg==
+
+--===============2431471634015646383==--

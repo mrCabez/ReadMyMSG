@@ -1,0 +1,39 @@
+From: Giona Ferri <giona.ferri@example.org>
+To: Consiglio direttivo <direttivo@example.org>
+Subject: Verbale della riunione di novembre
+Date: Wed, 02 Dec 2026 18:40:00 +0100
+Message-ID: <179674826031.864.1697611046421119255@example.org>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============5379380898037606344=="
+
+--===============5379380898037606344==
+Content-Type: multipart/alternative;
+ boundary="===============2880564496162254296=="
+
+--===============2880564496162254296==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Ciao, in allegato il verbale della riunione di novembre.
+
+--===============2880564496162254296==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Calibri,Carlito,Arial,sans-serif;font-size:1=
+1pt;color:#222"><p>Ciao,</p><p>in allegato il verbale della riunione di novem=
+bre. Mandate eventuali correzioni entro venerd=C3=AC.</p><p>Giona</p></body><=
+/html>
+
+--===============2880564496162254296==--
+
+--===============5379380898037606344==
+Content-Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Verbale novembre.docx"
+MIME-Version: 1.0
+
+UEsgZGVtbw==
+
+--===============5379380898037606344==--

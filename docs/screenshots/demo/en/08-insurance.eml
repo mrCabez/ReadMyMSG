@@ -1,0 +1,49 @@
+From: Insurance Office <office@example.com>
+To: Anna Becker <anna.becker@example.org>
+Subject: Renewal of the event insurance
+Date: Thu, 05 Nov 2026 14:45:00 +0100
+Message-ID: <179674826029.864.7462679605298165380@example.org>
+Importance: High
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1809839118017509263=="
+
+--===============1809839118017509263==
+Content-Type: multipart/alternative;
+ boundary="===============5651884583980777604=="
+
+--===============5651884583980777604==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Your event insurance expires on 31 December.
+
+--===============5651884583980777604==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Calibri,Carlito,Arial,sans-serif;font-size:1=
+1pt;color:#222"><p>Dear Ms Becker,</p><p>your event insurance expires on <b>3=
+1 December 2026</b>. Please return the signed renewal form.</p></body></html>
+
+--===============5651884583980777604==--
+
+--===============1809839118017509263==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Renewal form.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2Jq
+CjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj4KZW5kb2Jq
+CjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA2MTIg
+NzkyXSAvQ29udGVudHMgNCAwIFIgL1Jlc291cmNlcyA8PCAvRm9udCA8PCAvRjEgNSAwIFIgPj4g
+Pj4gPj4KZW5kb2JqCjQgMCBvYmoKPDwgL0xlbmd0aCA0MyA+PgpzdHJlYW0KQlQgL0YxIDE4IFRm
+IDcyIDcyMCBUZCAoUmVuZXdhbCBmb3JtKSBUaiBFVAplbmRzdHJlYW0KZW5kb2JqCjUgMCBvYmoK
+PDwgL1R5cGUgL0ZvbnQgL1N1YnR5cGUgL1R5cGUxIC9CYXNlRm9udCAvSGVsdmV0aWNhID4+CmVu
+ZG9iagp4cmVmCjAgNgowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwMDkgMDAwMDAgbiAKMDAw
+MDAwMDA1OCAwMDAwMCBuIAowMDAwMDAwMTE1IDAwMDAwIG4gCjAwMDAwMDAyNDEgMDAwMDAgbiAK
+MDAwMDAwMDMzNCAwMDAwMCBuIAp0cmFpbGVyCjw8IC9TaXplIDYgL1Jvb3QgMSAwIFIgPj4Kc3Rh
+cnR4cmVmCjQwNAolJUVPRgo=
+
+--===============1809839118017509263==--

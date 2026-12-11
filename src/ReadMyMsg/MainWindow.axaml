@@ -1,0 +1,104 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:ReadMyMsg"
+        x:Class="ReadMyMsg.MainWindow"
+        Title="ReadMyMSG" Width="1180" Height="760" MinWidth="640" MinHeight="400"
+        WindowStartupLocation="CenterScreen" FontSize="13" Background="White"
+        Icon="avares://ReadMyMSG/Assets/ReadMyMsg.png"
+        DragDrop.AllowDrop="True">
+    <DockPanel>
+        <Border DockPanel.Dock="Top" Background="#F5F6F8" BorderBrush="#DDE0E5" BorderThickness="0,0,0,1" Padding="8,6">
+            <DockPanel>
+                <Button x:Name="LanguageButton" DockPanel.Dock="Right" Classes="bar" Margin="4,0,0,0" VerticalAlignment="Top">
+                    <StackPanel Orientation="Horizontal" Spacing="6">
+                        <Path Width="16" Height="16" Stretch="Uniform" Stroke="#2D5FA8" StrokeThickness="1.6" VerticalAlignment="Center"
+                              Data="M12,2 A10,10 0 1 1 11.99,2 Z M2,12 L22,12 M12,2 C7,6.5 7,17.5 12,22 M12,2 C17,6.5 17,17.5 12,22 M4.2,6.5 L19.8,6.5 M4.2,17.5 L19.8,17.5" />
+                        <TextBlock x:Name="LanguageName" VerticalAlignment="Center" />
+                    </StackPanel>
+                    <Button.Flyout>
+                        <MenuFlyout Placement="BottomEdgeAlignedRight" />
+                    </Button.Flyout>
+                </Button>
+                <WrapPanel>
+                    <Button x:Name="OpenFileButton" Classes="bar" Click="OnOpenFile" />
+                    <Button x:Name="OpenFolderButton" Classes="bar" Click="OnOpenFolder" />
+                    <CheckBox x:Name="Subfolders" VerticalAlignment="Center" Margin="4,0,12,0" />
+                    <Button x:Name="SaveAllButton" Classes="bar" Click="OnSaveAll" IsEnabled="False" />
+                    <Button x:Name="PrintButton" Classes="bar" Click="OnPrint" IsEnabled="False" />
+                    <Button x:Name="PdfButton" Classes="bar" Click="OnPdf" IsEnabled="False" />
+                    <Button x:Name="HeadersButton" Classes="bar" Click="OnHeaders" IsEnabled="False" />
+                    <Button x:Name="AssociateButton" Classes="bar" Click="OnAssociate" />
+                </WrapPanel>
+            </DockPanel>
+        </Border>
+
+        <Border DockPanel.Dock="Bottom" Background="#F5F6F8" BorderBrush="#DDE0E5" BorderThickness="0,1,0,0" Padding="10,3">
+            <TextBlock x:Name="Status" Foreground="#555" TextTrimming="CharacterEllipsis" />
+        </Border>
+
+        <Grid x:Name="MainGrid" ColumnDefinitions="0,Auto,*">
+            <DockPanel x:Name="ListPanel">
+                <DockPanel DockPanel.Dock="Top" Margin="8">
+                    <TextBlock x:Name="SearchLabel" VerticalAlignment="Center" Foreground="#666" Margin="0,0,8,0" />
+                    <TextBox x:Name="Search" Padding="6,4" />
+                </DockPanel>
+                <ListBox x:Name="Items" BorderThickness="0" Background="White"
+                         ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+                    <ListBox.Styles>
+                        <Style Selector="ListBoxItem">
+                            <Setter Property="Padding" Value="8,6" />
+                            <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                        </Style>
+                    </ListBox.Styles>
+                    <ListBox.ItemTemplate>
+                        <DataTemplate x:DataType="local:MailItem">
+                            <StackPanel ToolTip.Tip="{Binding Path}" AutomationProperties.Name="{Binding DisplaySubject}">
+                                <DockPanel>
+                                    <TextBlock DockPanel.Dock="Right" Text="{Binding DateText}" Foreground="#666" FontSize="11" Margin="8,2,0,0" />
+                                    <TextBlock Text="{Binding DisplayFrom}" TextTrimming="CharacterEllipsis" Foreground="#444" />
+                                </DockPanel>
+                                <DockPanel>
+                                    <Path DockPanel.Dock="Right" Classes="icon" Data="{StaticResource ClipIcon}" IsVisible="{Binding HasAttachments}" Width="11" Height="11" />
+                                    <TextBlock Text="{Binding DisplaySubject}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"
+                                               Foreground="{Binding SubjectBrush}" />
+                                </DockPanel>
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </DockPanel>
+            <GridSplitter x:Name="Splitter" Grid.Column="1" Width="5" Background="#E6E8EC" IsVisible="False"
+                          ResizeDirection="Columns" />
+
+            <Grid Grid.Column="2" Background="White" MinWidth="300">
+                <TextBlock x:Name="Empty" HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="#777" FontSize="16"
+                           TextAlignment="Center" TextWrapping="Wrap" Margin="24" />
+                <DockPanel x:Name="Viewer" IsVisible="False">
+                    <StackPanel DockPanel.Dock="Top" Margin="16,12,16,8">
+                        <DockPanel>
+                            <TextBlock x:Name="ImportantMark" DockPanel.Dock="Left" Text="!" Foreground="#C62828" FontSize="20" FontWeight="Bold"
+                                       Margin="0,0,8,0" VerticalAlignment="Top" IsVisible="False" />
+                            <TextBox x:Name="SubjectBox" Classes="field" FontSize="20" FontWeight="SemiBold" MaxHeight="90" />
+                        </DockPanel>
+                        <Grid x:Name="Fields" Margin="0,6,0,0" ColumnDefinitions="Auto,*" />
+                        <Border x:Name="NoticeBar" Background="#E8F0FE" Padding="8,5" Margin="0,8,0,0" IsVisible="False">
+                            <TextBlock x:Name="Notice" TextWrapping="Wrap" />
+                        </Border>
+                        <ScrollViewer MaxHeight="96" VerticalScrollBarVisibility="Auto" Margin="0,6,0,0">
+                            <WrapPanel x:Name="AttachmentPanel" />
+                        </ScrollViewer>
+                        <Border x:Name="RemoteBar" Background="#FFF6DD" Padding="8,4" Margin="0,8,0,0" IsVisible="False">
+                            <DockPanel>
+                                <Button x:Name="RemoteButton" DockPanel.Dock="Right" Click="OnShowRemote" Padding="8,2" />
+                                <TextBlock x:Name="RemoteText" VerticalAlignment="Center" TextWrapping="Wrap" Margin="0,0,10,0" />
+                            </DockPanel>
+                        </Border>
+                    </StackPanel>
+                    <Border BorderBrush="#E6E8EC" BorderThickness="0,1,0,0">
+                        <Panel x:Name="WebHost" />
+                    </Border>
+                </DockPanel>
+            </Grid>
+        </Grid>
+    </DockPanel>
+</Window>

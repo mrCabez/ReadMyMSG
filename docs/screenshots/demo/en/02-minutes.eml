@@ -1,0 +1,38 @@
+From: Jonas Weber <jonas.weber@example.org>
+To: Board <board@example.org>
+Subject: Minutes of the November meeting
+Date: Wed, 02 Dec 2026 18:40:00 +0100
+Message-ID: <179674826027.864.6410638907679288053@example.org>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============3557331510641755525=="
+
+--===============3557331510641755525==
+Content-Type: multipart/alternative;
+ boundary="===============4841556239717660747=="
+
+--===============4841556239717660747==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello, the minutes of the November meeting are attached.
+
+--===============4841556239717660747==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D"font-family:Calibri,Carlito,Arial,sans-serif;font-size:1=
+1pt;color:#222"><p>Hello,</p><p>the minutes of the November meeting are attac=
+hed. Please send corrections by Friday.</p><p>Jonas</p></body></html>
+
+--===============4841556239717660747==--
+
+--===============3557331510641755525==
+Content-Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Minutes November.docx"
+MIME-Version: 1.0
+
+UEsgZGVtbw==
+
+--===============3557331510641755525==--
