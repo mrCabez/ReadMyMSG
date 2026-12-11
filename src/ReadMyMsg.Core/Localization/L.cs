@@ -95,7 +95,7 @@ public static partial class L
             .Where(n => n.StartsWith(ResourcePrefix, StringComparison.Ordinal) && n.EndsWith(".po", StringComparison.Ordinal))
             .Select(n => n[ResourcePrefix.Length..^3]);
         var others = codes.Where(c => c != SourceLanguage)
-            .Select(c => new LanguageInfo(c, NativeName(c)))
+            .Select(c => new LanguageInfo(c, LoadCatalog(c)?.HeaderValue("X-Language-Name") is { Length: > 0 } declared ? declared : NativeName(c)))
             .OrderBy(l => l.NativeName, StringComparer.Create(CultureInfo.InvariantCulture, CompareOptions.IgnoreNonSpace | CompareOptions.IgnoreCase));
         return [new LanguageInfo(SourceLanguage, NativeName(SourceLanguage)), .. others];
     }

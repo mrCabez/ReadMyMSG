@@ -143,7 +143,7 @@ public class LoaderTests
         var d = MailLoader.Load(Encoding.ASCII.GetBytes(eml));
         Assert.Contains("Caffè", d.BodyHtml);
         Assert.Contains("middle of a word", d.BodyHtml);
-        Assert.DoesNotContain('\0', d.BodyHtml);
+        Assert.DoesNotContain('\0', d.BodyHtml!);
         Assert.Contains("data:image/png;base64,", HtmlRenderer.Render(d));
         Assert.Empty(d.VisibleAttachments);
     }

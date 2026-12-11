@@ -5,7 +5,7 @@ per Windows, Linux e macOS.**
 
 [Read in English](README.md)
 
-🌐 Lingue dell'interfaccia: English · Deutsch · Español · Français · Italiano · 日本語 · 中文（简体） — [chiedi un'altra lingua](#traduzioni)
+🌐 Lingue dell'interfaccia: English · Deutsch · Español · Français · Italiano · 日本語 · 简体中文 — [chiedi un'altra lingua](#traduzioni)
 
 ReadMyMSG apre un singolo messaggio oppure **un'intera cartella di messaggi, sottocartelle comprese**, e
 permette di **cercare in tutti contemporaneamente**. Funziona **offline, senza installazione e senza inviare

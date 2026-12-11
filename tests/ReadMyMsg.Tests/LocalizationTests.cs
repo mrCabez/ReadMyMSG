@@ -113,7 +113,7 @@ public class LocalizationTests : IDisposable
         Assert.Equal("Español", names["es"]);
         Assert.Equal("Français", names["fr"]);
         Assert.Equal("日本語", names["ja"]);
-        Assert.Equal("中文（简体）", names["zh_Hans"]);
+        Assert.Equal("简体中文", names["zh_Hans"]);
     }
 
     [Theory]
@@ -131,6 +131,15 @@ public class LocalizationTests : IDisposable
     {
         foreach (var language in L.Available.Select(l => l.Code).Where(c => c is not "ja" and not "zh_Hans"))
             Assert.Null(LanguageFonts.For(language));
+    }
+
+    [Fact]
+    public void Every_translation_declares_the_name_of_its_language()
+    {
+        var files = Directory.GetFiles(Locales, "*.po");
+        Assert.NotEmpty(files);
+        foreach (var file in files)
+            Assert.Matches(@"(?m)^""X-Language-Name: [^\\""]+\\n""$", File.ReadAllText(file));
     }
 
     [Fact]

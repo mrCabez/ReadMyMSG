@@ -71,11 +71,12 @@ A request for a new language is welcome even if you cannot translate it yourself
 
 1. Copy `readmymsg.pot` to `<code>.po` in the same folder, where `<code>` is the language code
    (`pt`, `pt_BR`, `nl`, …).
-2. In the header set `Language: <code>` and the correct `Plural-Forms` line for your language
-   (Poedit fills it in automatically).
+2. In the header set `Language: <code>`, the correct `Plural-Forms` line for your language (Poedit fills
+   it in automatically) and `X-Language-Name:` with the name of the language written in the language
+   itself, as it should appear in the menu (for example `X-Language-Name: Nederlands`).
 3. Translate, then run `dotnet test ReadMyMSG.slnx` to check the file.
 
-The language name in the menu is taken from the system (for example "Nederlands"): nothing else is needed.
+The name in the menu comes from `X-Language-Name`, so it is the same on every system.
 
 ## Code
 
