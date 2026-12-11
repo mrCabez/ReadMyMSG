@@ -4,7 +4,7 @@ All notable changes to ReadMyMSG are listed here.
 The format follows [Keep a Changelog](https://keepachangelog.com/) and versions follow
 [Semantic Versioning](https://semver.org/).
 
-## [1.0.0] - Unreleased
+## [1.0.0] - 2026-12-11
 
 ### Added
 - First public version, based on a private Windows program by the same author.
